@@ -4,8 +4,7 @@
 - [@floreaGabriel](https://github.com/floreaGabriel) - Core Development
 - [@tavigingu](https://github.com/tavigingu) - Core Development
 - [@SabinGhost19](https://github.com/SabinGhost19) - Core Development
-- [@lucaapahidean](https://github.com/lucaapahidean) - Data Extraction, Aggregation & ML Analysis
-- [@Nicky261](https://github.com/Nicky261) - Data Extraction, Aggregation & ML Analysis
+
 
 ---
 
